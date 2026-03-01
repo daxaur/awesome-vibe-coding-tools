@@ -53,6 +53,7 @@
 - **[Qoder CLI](https://qoder.com/cli):** Command-line version of Qoder, bringing intelligent code generation and AI programming assistance to the terminal with multi-language support and smart refactoring capabilities.
 - **[qwen-code](https://github.com/QwenLM/qwen-code):** Terminal-based coding agent from Alibaba Cloud that lives in the digital world. Features full codebase awareness, OAuth authentication, multi-model support, and strong code understanding capabilities. Supports code generation, debugging, and refactoring with 1M context window and vision model integration.
 - **[Auggie](https://augmentcode.com/cli):** Command-line version of Augment Code, bringing enterprise-grade AI coding assistance to the terminal with large context windows and regulatory compliance features.
+- **[OpenPaw](https://github.com/daxaur/openpaw):** Open-source CLI tool (npx pawmode) that turns Claude Code into a personal assistant with 38 skills including email, calendar, Spotify, smart home, Slack, GitHub, and more. No daemon, no cloud, MIT licensed.
 
 
 
